@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <div id="book-list"></div>
+
+  <script>
+    const books = {
+      "HTML入門": 2500,
+      "やさしいJS本": 2800
+    };
+
+    const bookList = document.getElementById("book-list");
+
+    for (let title in books) {
+      const price = books[title];
+      const p = document.createElement("p");
+      p.textContent = `${title}  ${price}円`;
+      bookList.appendChild(p);
+    }
+  </script>
+</body>
+</html>
